@@ -1,0 +1,7 @@
+Put your images in this folder with these names:
+- francisca.jpg
+- paco.jpg
+- quica.jpg
+- curro.jpg
+
+The app imports them from src/assets/images/.
